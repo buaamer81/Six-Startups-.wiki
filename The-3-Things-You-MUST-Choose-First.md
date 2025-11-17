@@ -83,6 +83,72 @@ Once you've answered these three questions, you'll know:
 * **WHY** you'll win
 
 This clarity will guide every decision: tech stack, pricing, marketing, hiring, and fundraising.
+---
+
+1️⃣ Who is your target trader?
+Day traders
+
+
+Swing traders
+
+
+Long-term investors
+
+
+Options traders
+
+
+Crypto traders
+
+
+Small hedge funds
+
+
+Prop traders
+
+
+2️⃣ Which market activity do you innovate?
+Pick ONE:
+Trading
+
+
+Analysis
+
+
+Risk
+
+
+Execution
+
+
+Liquidity
+
+
+Education
+
+
+Infrastructure
+
+
+3️⃣ What is your edge?
+Examples:
+Faster signals
+
+
+Better predictions
+
+
+Simpler UI
+
+
+Better risk control
+
+
+Lower latency
+
+
+Better data coverage
+
 
 ---
 
