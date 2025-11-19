@@ -4,15 +4,15 @@ Here’s your Day 1–7 roadmap. You can literally copy this into a todo app.
 
 🔹 Day 1 – Lock the spec & structure the repo
 
- Create a Git repo: trading-copilot
+ * Create a Git repo: trading-copilot
 
- Create basic folders:
+ * Create basic folders:
 
-/backend (Python)
+> /backend (Python)
 
-/frontend (for now, just streamlit_app.py)
+> /frontend (for now, just streamlit_app.py)
 
-/docs (notes, diagrams)
+> /docs (notes, diagrams)
 
  Write a short spec in /docs/mvp_v1.md:
 
