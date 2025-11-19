@@ -8,21 +8,19 @@ Here’s your Day 1–7 roadmap. You can literally copy this into a todo app.
 
  * Create basic folders:
 
-> /backend (Python)
+    * /backend (Python)
+    * /frontend (for now, just streamlit_app.py)
+    * /docs (notes, diagrams)
 
-> /frontend (for now, just streamlit_app.py)
+ * Write a short spec in /docs/mvp_v1.md:
 
-> /docs (notes, diagrams)
+    * One-liner
 
- Write a short spec in /docs/mvp_v1.md:
+    * Target user
 
-One-liner
+    * v1 features (list above)
 
-Target user
-
-v1 features (list above)
-
- Decide stack: Python + Streamlit + SQLite (just accept it and move 😄).
+*  Decide stack: Python + Streamlit + SQLite (just accept it and move 😄).
 
 🔹 Day 2 – Database + data models
 
