@@ -20,3 +20,7 @@ Before diving into any startup type, you must make these critical decisions:
 ### 1️⃣ Who is your target trader?
 ### 2️⃣ Which market activity do you innovate?
 ### 3️⃣ What is your edge?
+
+---
+
+### 🔥 [[V1 Trial]]
