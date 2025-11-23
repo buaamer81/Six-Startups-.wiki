@@ -116,7 +116,7 @@ You make money from:
 
 ## 5 [[Begin Coding]]
 
-**1 Project structure (backend v0)**
+**1 [[Project structure (backend v0)]]**
 * Study market microstructure and trading strategies
 * Analyze historical data for patterns
 * Paper trade to validate ideas without risk
