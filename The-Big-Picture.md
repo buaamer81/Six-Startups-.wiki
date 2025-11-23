@@ -116,35 +116,45 @@ You make money from:
 
 ## 5 [[Begin Coding]]
 
-**Phase 1: Research (1–3 months)**
+** 1 Project structure (backend v0)**
 * Study market microstructure and trading strategies
 * Analyze historical data for patterns
 * Paper trade to validate ideas without risk
 
-**Phase 2: Development (2–4 months)**
+** 2 requirements.txt**
 * Build backtesting framework
 * Implement trading strategies in code
-* Create risk management system
-* Develop execution engine
 
-**Phase 3: Testing (2–6 months)**
+** 3 config.py – central settings**
 * Backtest on multiple years of data
 * Forward test on paper trading
-* Stress test during high volatility periods
-* Optimize for different market conditions
 
-**Phase 4: Live Trading (Start small)**
+** 4 schemas.py – request/response shapes**
 * Begin with minimal capital ($1k–$5k)
 * Monitor performance daily
-* Iterate based on live results
-* Scale gradually as confidence grows
 
-**Critical success factors:**
+
+** 5 services/risk.py – core risk logic (≤3R-friendly)**
 * Start simple – Complex ≠ better
 * Focus on risk management over returns
-* Keep transaction costs in models
-* Expect slippage in live trading
-* Monitor constantly in early days
+
+** 6 services/signals.py – first signal engine (rule-based stub)**
+* Start simple – Complex ≠ better
+* Focus on risk management over returns
+
+** 7 services/broker.py – broker execution wrapper (Alpaca-style stub)**
+* Start simple – Complex ≠ better
+* Focus on risk management over returns
+
+** 8 routers – FastAPI endpoints**
+* Start simple – Complex ≠ better
+* Focus on risk management over returns
+
+
+** 9 main.py – wire everything up**
+* Start simple – Complex ≠ better
+* Focus on risk management over returns
+
 
 ---
 
