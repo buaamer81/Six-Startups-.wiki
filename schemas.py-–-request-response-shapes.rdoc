@@ -1,0 +1,66 @@
+# app/schemas.py
+from pydantic import BaseModel, Field
+from typing import Optional, List
+from datetime import datetime
+
+
+class HealthResponse(BaseModel):
+    status: str
+    app: str
+    environment: str
+
+
+class SignalRequest(BaseModel):
+    symbol: str = Field(..., example="AAPL")
+    timeframe: str = Field("1D", example="1D")  # 1m, 5m, 1H, 1D
+    lookback: int = Field(100, ge=20, le=500)
+
+
+class Signal(BaseModel):
+    symbol: str
+    timeframe: str
+    trend: str        # "bullish", "bearish", "sideways"
+    momentum: float   # -1.0 to 1.0
+    reversal_risk: float  # 0–1
+    confidence: float     # 0–1
+    generated_at: datetime
+
+
+class SignalResponse(BaseModel):
+    signal: Signal
+
+
+class RiskCalcRequest(BaseModel):
+    account_size: float = Field(..., gt=0)
+    risk_pct: float = Field(..., gt=0, lt=0.05, description="Fraction of account at risk (e.g. 0.01 for 1%)")
+    entry_price: float = Field(..., gt=0)
+    stop_price: float = Field(..., gt=0)
+    direction: str = Field(..., regex="^(long|short)$")
+    symbol: str = Field(..., example="AAPL")
+
+
+class RiskCalcResponse(BaseModel):
+    symbol: str
+    position_size: float  # number of shares
+    risk_amount: float    # $ at risk
+    r_multiple_per_unit: float
+    stop_distance: float
+    direction: str
+
+
+class MarketOrderRequest(BaseModel):
+    symbol: str
+    qty: float = Field(..., gt=0)
+    side: str = Field(..., regex="^(buy|sell)$")
+    type: str = "market"
+    time_in_force: str = "day"
+    client_order_id: Optional[str] = None
+
+
+class MarketOrderResponse(BaseModel):
+    id: str
+    symbol: str
+    qty: float
+    side: str
+    status: str
+    submitted_at: datetime
