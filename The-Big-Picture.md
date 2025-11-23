@@ -8,6 +8,35 @@
 
 ## 1. [[Architecture]]
 
+[ Web App / Mobile / Public Site ]
+              │
+      [ API Gateway / BFF ]
+              │
+ ┌─────────────────────────────────────┐
+ │  Core Backend Services             │
+ │  - Auth & Users                    │
+ │  - Subscriptions/Billing           │
+ │  - Portfolio & Risk Engine         │
+ │  - Market Data & Feature Pipeline  │
+ │  - AI Signals & Strategy Engine    │
+ │  - Backtester                      │
+ │  - Execution Engine (Brokers)      │
+ │  - Notifications                   │
+ │  - Analytics & Logging             │
+ └─────────────────────────────────────┘
+              │
+     ┌─────────────────────┐
+     │   Data Layer        │
+     │   - OLTP DB (SQL)   │
+     │   - Time-series DB  │
+     │   - Data Lake (S3)  │
+     │   - Feature Store   │
+     │   - Model Registry  │
+     └─────────────────────┘
+              │
+     [ Brokers | Data Providers | Stripe ]
+
+
 A system that trades automatically based on:
 
 **Price Action Strategies:**
