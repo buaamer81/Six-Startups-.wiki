@@ -1,4 +1,4 @@
-# 🔥 1. [[Algorithmic Trading Startup]]
+# 🔥 1. [[Architecture]]
 
 [[← Back to Home|Home]]
 
