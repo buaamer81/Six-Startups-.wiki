@@ -127,46 +127,7 @@ You make money from:
 
 ---
 
-## [[Startup Model]]
 
-Basically a **quant trading shop, but lightweight**. Exactly like early Renaissance, DE Shaw, Jane Street.
-
-**Key differences from big firms:**
-* Lower overhead (solo or small team)
-* Focus on 1–2 strategies instead of dozens
-* Trade smaller size (less market impact)
-* Faster iteration and adaptation
-* Bootstrap with own capital
-
-**Competitive advantages:**
-* Nimbleness – You can pivot quickly
-* Lower fees – Compete on cost if needed
-* Niche focus – Specialize in underserved markets
-* Technology – Use modern ML tools unavailable to older firms
-
----
-
-## [[Common Pitfalls to Avoid]]
-
-* **Overfitting** – Your backtest looks perfect but fails live
-* **Ignoring transaction costs** – Fees and slippage kill profits
-* **Over-leveraging** – One bad trade wipes you out
-* **Lack of diversification** – Don't bet everything on one strategy
-* **Ignoring market regime changes** – Markets evolve, strategies decay
-
----
-
-## [[Legal & Regulatory]]
-
-**If trading your own money:**
-* Generally no registration required
-* Pay capital gains taxes on profits
-
-**If managing others' money:**
-* May need to register as Investment Advisor (SEC)
-* Comply with accredited investor rules
-* Consider forming an LLC or fund structure
-* Consult securities attorney before accepting capital
 
 ---
 
