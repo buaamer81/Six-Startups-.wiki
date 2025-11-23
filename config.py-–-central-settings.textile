@@ -21,3 +21,10 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+
+.env example (DON’T commit to git):
+
+ALPACA_API_KEY=your_key_here
+ALPACA_API_SECRET=your_secret_here
+ALPACA_BASE_URL=https://paper-api.alpaca.markets
+ENVIRONMENT=development
