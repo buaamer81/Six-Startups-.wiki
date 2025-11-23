@@ -1,4 +1,4 @@
-# 🔥 1. [[Architecture]]
+# 🔥 The Big Picture
 
 [[← Back to Home|Home]]
 
@@ -6,7 +6,7 @@
 
 ---
 
-## [[What You Build]]
+## 1.[[Architecture]]
 
 A system that trades automatically based on:
 
