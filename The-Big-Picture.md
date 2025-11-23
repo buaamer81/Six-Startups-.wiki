@@ -1,4 +1,4 @@
-# 🔥 1. Algorithmic Trading Startup
+# 🔥 1. [[Algorithmic Trading Startup]]
 
 [[← Back to Home|Home]]
 
