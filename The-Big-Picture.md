@@ -56,7 +56,7 @@ A system that trades automatically based on:
 
 ---
 
-## [[Revenue Model]]
+## 3 [[Product UIl]]
 
 You make money from:
 
@@ -72,7 +72,7 @@ You make money from:
 
 ---
 
-## [[Tech You Need]]
+## 4 [[Execution Plan]]
 
 **Core Stack:**
 * **Python** (NumPy, Pandas, PyTorch, scikit-learn) – Data analysis and modeling
@@ -93,7 +93,7 @@ You make money from:
 
 ---
 
-## [[How to Build It]]
+## 5 [[Begin Coding]]
 
 **Phase 1: Research (1–3 months)**
 * Study market microstructure and trading strategies
