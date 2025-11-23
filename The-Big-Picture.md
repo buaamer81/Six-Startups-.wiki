@@ -117,43 +117,22 @@ You make money from:
 ## 5 [[Begin Coding]]
 
 **1 [[Project structure (backend v0)]]**
-* Study market microstructure and trading strategies
-* Analyze historical data for patterns
-* Paper trade to validate ideas without risk
 
-**2 requirements.txt**
-* Build backtesting framework
-* Implement trading strategies in code
+**2 [[requirements.tx]]t**
 
-**3 config.py – central settings**
-* Backtest on multiple years of data
-* Forward test on paper trading
+**3 [[config.py – central settings]]**
 
-**4 schemas.py – request/response shapes**
-* Begin with minimal capital ($1k–$5k)
-* Monitor performance daily
+**4 [[schemas.py – request/response shapes]]**
 
+**5 [[services/risk.py – core risk logic (≤3R-friendly)]]**
 
-**5 services/risk.py – core risk logic (≤3R-friendly)**
-* Start simple – Complex ≠ better
-* Focus on risk management over returns
+**6 [[services/signals.py – first signal engine (rule-based stub)]]**
 
-**6 services/signals.py – first signal engine (rule-based stub)**
-* Start simple – Complex ≠ better
-* Focus on risk management over returns
+**7 [[services/broker.py – broker execution wrapper (Alpaca-style stub)]]**
 
-**7 services/broker.py – broker execution wrapper (Alpaca-style stub)**
-* Start simple – Complex ≠ better
-* Focus on risk management over returns
+**8 [[routers – FastAPI endpoints]]**
 
-**8 routers – FastAPI endpoints**
-* Start simple – Complex ≠ better
-* Focus on risk management over returns
-
-
-**9 main.py – wire everything up**
-* Start simple – Complex ≠ better
-* Focus on risk management over returns
+**9 [[main.py – wire everything up]]**
 
 
 ---
