@@ -6,7 +6,7 @@
 
 ---
 
-## 1.[[Architecture]]
+## 1. [[Architecture]]
 
 A system that trades automatically based on:
 
@@ -37,7 +37,7 @@ A system that trades automatically based on:
 
 ---
 
-## [[Target Customers]]
+## 2. [[Pitch Deck]]
 
 **Your Own Trading:**
 * Start with your own capital ($10k–$100k)
