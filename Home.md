@@ -24,3 +24,7 @@ Before diving into any startup type, you must make these critical decisions:
 ---
 
 ### 🔥 [[V1 Trial]]
+
+---
+
+### 🔥 [[The Big Picture]]
