@@ -118,7 +118,7 @@ You make money from:
 
 **1 [[Project structure (backend v0)]]**
 
-**2 [[requirements.tx]]t**
+**2 [[requirements.txt]]**
 
 **3 [[config.py – central settings]]**
 
