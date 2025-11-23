@@ -8,62 +8,54 @@
 
 ## 1. [[Architecture]]
 
-[ Web App / Mobile / Public Site ]
-              │
-      [ API Gateway / BFF ]
-              │
- ┌─────────────────────────────────────┐
- │  Core Backend Services             │
- │  - Auth & Users                    │
- │  - Subscriptions/Billing           │
- │  - Portfolio & Risk Engine         │
- │  - Market Data & Feature Pipeline  │
- │  - AI Signals & Strategy Engine    │
- │  - Backtester                      │
- │  - Execution Engine (Brokers)      │
- │  - Notifications                   │
- │  - Analytics & Logging             │
- └─────────────────────────────────────┘
-              │
-     ┌─────────────────────┐
-     │   Data Layer        │
-     │   - OLTP DB (SQL)   │
-     │   - Time-series DB  │
-     │   - Data Lake (S3)  │
-     │   - Feature Store   │
-     │   - Model Registry  │
-     └─────────────────────┘
-              │
-     [ Brokers | Data Providers | Stripe ]
 
 
-A system that trades automatically based on:
+Think in layers:
 
-**Price Action Strategies:**
-* Trend following (moving averages, breakouts)
-* Mean reversion (RSI, Bollinger Bands)
-* Momentum trading (volume analysis, price velocity)
+Client layer → API/BFF → Core Services → Data & ML Layer → External Integrations
 
-**Machine Learning Models:**
-* Predictive models for price movements
-* Classification models for trade signals
-* Reinforcement learning for adaptive strategies
+**Client Layer**
+* Web App (Trader Dashboard)
+* 2.2 Mobile (Future)
 
-**Statistical Signals:**
-* Pair trading (cointegration analysis)
-* Statistical arbitrage
-* Time series forecasting (ARIMA, GARCH)
+**API Gateway / Backend-for-Frontend (BFF)**
+* Tech
+* Responsibilities:
 
-**Arbitrage Opportunities:**
-* Cross-exchange arbitrage
-* Triangular arbitrage (crypto)
-* Latency arbitrage
+**Core Backend Services**
+* Auth & User Service
+* Subscription & Billing Service
+* Market Data & Feature Pipeline Service
+* AI Signals & Feature Engine
+* Risk Engine Service (Signature Feature)
+* Strategy Engine Service
+* Execution Engine (Broker Connectors)
+* Portfolio & Accounts Service
+* Backtester Service
+* Notifications Service
+* Logging & Analytics Service
 
-**Options Strategies:**
-* Volatility trading
-* Delta-neutral strategies
-* Automated spreads (iron condors, butterflies)
+**Data & ML Layer**
+* OLTP Database (Primary)
+* Time-Series Database
+* Data Lake (Object Storage)
+* Feature Store & Model Registry
 
+**Infrastructure & DevOps**
+* Environments
+* Runtime
+* Messaging / Queues
+* Observability
+
+**Security, Compliance & Safety**
+* Auth/Security:
+* Compliance mindset:
+* Safety controls for traders:
+
+**Phase Plan: How You Actually Build This**
+* Phase 1 (MVP – 0 to ~1,000 users)
+* Phase 2 (Seed – 1,000 to ~10,000 users)
+* Phase 3 (Scale – 10,000+ users, B2B clients)
 ---
 
 ## 2. [[Pitch Deck]]
